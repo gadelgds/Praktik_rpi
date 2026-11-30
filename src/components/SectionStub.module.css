@@ -1,0 +1,71 @@
+.stub {
+  min-height: 351px;
+  margin-top: 46px;
+  padding: 48px;
+  background: var(--white);
+  border-radius: 28px;
+  box-shadow: var(--shadow-hero-card);
+}
+
+.eyebrow {
+  color: var(--orange);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 24px 0 16px;
+  color: var(--ink);
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+  line-height: 1.18;
+}
+
+.text {
+  margin: 0 0 32px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.placeholders {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.placeholders span {
+  height: 48px;
+  flex: 1;
+  background: var(--cream);
+  border-radius: 8px;
+}
+
+.button {
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 5px;
+  background: var(--orange);
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.18);
+}
+
+@media (max-width: 700px) {
+  .stub {
+    padding: 28px;
+  }
+
+  .title {
+    font-size: 30px;
+  }
+
+  .placeholders {
+    flex-direction: column;
+  }
+}
