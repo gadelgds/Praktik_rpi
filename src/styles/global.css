@@ -8,8 +8,6 @@
   --muted: #8d837c;
   --white: #ffffff;
 
-  --shadow-header: 0 4px 12px rgba(59, 35, 27, 0.12);
-  --shadow-card: 0 4px 10px rgba(59, 35, 27, 0.13);
   --shadow-hero-card: 0 6px 16px rgba(59, 35, 27, 0.14);
 
   font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif;

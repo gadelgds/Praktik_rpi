@@ -3,7 +3,6 @@ import Header from './components/Header.jsx';
 import Hero from './components/Hero.jsx';
 import Steps from './components/Steps.jsx';
 import SectionStub from './components/SectionStub.jsx';
-import FooterNote from './components/FooterNote.jsx';
 import { HOME_ID, NAV_ITEMS, SECTION_CONTENT } from './data/content.js';
 import styles from './App.module.css';
 
@@ -49,8 +48,6 @@ export default function App() {
             />
           )}
         </main>
-
-        <FooterNote />
       </div>
     </div>
   );
