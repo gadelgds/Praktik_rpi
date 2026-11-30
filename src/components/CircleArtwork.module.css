@@ -1,0 +1,49 @@
+.card {
+  position: relative;
+  width: 414px;
+  height: 351px;
+  background: var(--white);
+  border-radius: 28px;
+  box-shadow: var(--shadow-hero-card);
+}
+
+.card span {
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+  box-shadow: 0 6px 12px rgba(45, 27, 20, 0.22);
+}
+
+.orangeCircle {
+  z-index: 1;
+  top: 49px;
+  left: 65px;
+  width: 160px;
+  height: 160px;
+  background: var(--circle-orange);
+}
+
+.goldCircle {
+  z-index: 2;
+  top: 81px;
+  left: 212px;
+  width: 162px;
+  height: 162px;
+  background: var(--circle-gold);
+}
+
+.brownCircle {
+  z-index: 3;
+  top: 182px;
+  left: 138px;
+  width: 108px;
+  height: 108px;
+  background: var(--circle-brown);
+}
+
+@media (max-width: 900px) {
+  .card {
+    transform: scale(0.86);
+    transform-origin: left top;
+  }
+}
