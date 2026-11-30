@@ -1,0 +1,38 @@
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 21px;
+  margin-top: 25px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  min-height: 62px;
+  padding: 18px 20px;
+  background: var(--white);
+  border-radius: 8px;
+  box-shadow: var(--shadow-card);
+}
+
+.number {
+  color: var(--orange);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.label {
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+@media (max-width: 700px) {
+  .steps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+}
