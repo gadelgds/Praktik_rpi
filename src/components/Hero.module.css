@@ -8,10 +8,11 @@
 
 .copy {
   min-width: 0;
+  margin-top: -6px;
 }
 
 .eyebrow {
-  margin: 0 0 28px;
+  margin: 0 0 20px;
   color: var(--orange);
   font-size: 11px;
   font-weight: 700;
@@ -21,29 +22,29 @@
 }
 
 .title {
-  margin: 0 0 42px;
+  margin: 0 0 44px;
   color: var(--ink);
-  font-size: 38px;
+  font-size: 34px;
   font-weight: 800;
-  letter-spacing: -0.8px;
-  line-height: 1.18;
+  letter-spacing: -1px;
+  line-height: 1.45;
 }
 
 .text {
-  max-width: 390px;
-  margin: 0 0 24px;
+  max-width: 430px;
+  margin: 0 0 33px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.6;
 }
 
 .cta {
-  padding: 13px 20px;
+  padding: 16px 19px;
   border: 0;
   border-radius: 5px;
   background: var(--orange);
   color: var(--white);
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 700;
   line-height: 1;
   cursor: pointer;

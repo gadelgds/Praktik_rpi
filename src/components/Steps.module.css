@@ -2,7 +2,8 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 21px;
-  margin-top: 25px;
+  margin-top: 27px;
+  margin-right: -10px;
 }
 
 .card {
@@ -34,5 +35,6 @@
   .steps {
     grid-template-columns: minmax(0, 1fr);
     gap: 12px;
+    margin-right: 0;
   }
 }
